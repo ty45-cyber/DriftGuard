@@ -1,0 +1,2 @@
+track = "Developer Workflow"
+pitch = "DriftGuard deterministically inspects PR diffs, config deltas, and test logs to classify change readiness, block prompt injection, and mutate PR review states with a SHA-256 audit proof."
